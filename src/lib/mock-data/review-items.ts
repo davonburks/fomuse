@@ -1,0 +1,63 @@
+import type { ReviewItem } from "@/lib/types/entities"
+
+export const mockReviewItems: ReviewItem[] = [
+  {
+    id: "rev-001",
+    user_id: "user-001",
+    subject_id: "subj-001",
+    skill_id: "skill-004",
+    note_id: "note-002",
+    title: "Clarify generateStaticParams vs dynamic rendering",
+    description:
+      "Still confused about when to use generateStaticParams versus just letting the route be dynamic.",
+    is_resolved: false,
+    due_date: "2025-03-15T00:00:00Z",
+    priority: 2,
+    created_at: "2025-03-13T18:20:00Z",
+    updated_at: "2025-03-13T18:20:00Z",
+  },
+  {
+    id: "rev-002",
+    user_id: "user-001",
+    subject_id: "subj-003",
+    skill_id: "skill-008",
+    note_id: "note-005",
+    title: "Understand consistent hashing virtual nodes",
+    description:
+      "Get the ring concept but virtual nodes are unclear. Find a good visual explanation.",
+    is_resolved: false,
+    due_date: "2025-03-16T00:00:00Z",
+    priority: 1,
+    created_at: "2025-03-10T14:35:00Z",
+    updated_at: "2025-03-10T14:35:00Z",
+  },
+  {
+    id: "rev-003",
+    user_id: "user-001",
+    subject_id: "subj-002",
+    skill_id: "skill-007",
+    note_id: "note-004",
+    title: "CTE vs subquery performance comparison",
+    description:
+      "Research when CTEs are optimized differently from subqueries in PostgreSQL specifically.",
+    is_resolved: false,
+    due_date: "2025-03-14T00:00:00Z",
+    priority: 2,
+    created_at: "2025-03-12T14:35:00Z",
+    updated_at: "2025-03-12T14:35:00Z",
+  },
+  {
+    id: "rev-004",
+    user_id: "user-001",
+    subject_id: "subj-004",
+    skill_id: "skill-011",
+    note_id: "note-008",
+    title: "When to use sculpt mode vs edit mode",
+    description: "Find a resource that explains the workflow difference clearly.",
+    is_resolved: false,
+    due_date: null,
+    priority: 0,
+    created_at: "2025-03-13T10:05:00Z",
+    updated_at: "2025-03-13T10:05:00Z",
+  },
+]
